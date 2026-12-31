@@ -30,7 +30,7 @@ Microsoft's D3D9On12 maintainers have previously suggested that registry key as 
 
 ## Before / after (GuJian 2, Windows 11 ARM64)
 
-![Before/after comparison](docs/comparison.jpg)
+![Before/after comparison](https://github.com/yeweimei/d3d9on12-compat/releases/download/v1.0.0/comparison.jpg)
 
 Top row: black interior → fully rendered indoor workshop. Bottom row: missing stage screens → screens visible after setting in-game **Environment Occlusion / SSAO** from *Ultra* to *Medium*.
 
@@ -38,9 +38,9 @@ Individual screenshots:
 
 | Before | After |
 | --- | --- |
-| ![black room](docs/before-room.jpg) | ![fixed room](docs/after-room.jpg) |
-| ![missing screens](docs/before-stage.jpg) | ![screens restored](docs/after-stage.jpg) |
-| ![statue artifacts](docs/before-statue.jpg) | ![statue fixed](docs/after-statue.jpg) |
+| ![black room](https://github.com/yeweimei/d3d9on12-compat/releases/download/v1.0.0/before-room.jpg) | ![fixed room](https://github.com/yeweimei/d3d9on12-compat/releases/download/v1.0.0/after-room.jpg) |
+| ![missing screens](https://github.com/yeweimei/d3d9on12-compat/releases/download/v1.0.0/before-stage.jpg) | ![screens restored](https://github.com/yeweimei/d3d9on12-compat/releases/download/v1.0.0/after-stage.jpg) |
+| ![statue artifacts](https://github.com/yeweimei/d3d9on12-compat/releases/download/v1.0.0/before-statue.jpg) | ![statue fixed](https://github.com/yeweimei/d3d9on12-compat/releases/download/v1.0.0/after-statue.jpg) |
 
 > GuJian 2 note: the shim fixes the NaN/fixed-function problems (black interiors and statue artifacts). The stage screens on this specific Adreno/D3D9On12 setup additionally require setting `ssao=2` (Medium) in `%LOCALAPPDATA%\Aurogon\GuJian2\GujianConfig.ini`; HDR, depth of field, shadows and resolution can stay at their original values. The shim itself does not edit game configuration.
 
@@ -61,6 +61,8 @@ All changes are process-local. The real `d3d9.dll`, system files and registry ar
 
 Requirements: 32-bit (x86) D3D9 game on Windows 10/11 where D3D9On12 is active (`d3d9on12.dll` loaded in the game process), and the game reads `d3d9.dll` from its own directory.
 
+Download the prebuilt package from [Releases](https://github.com/yeweimei/d3d9on12-compat/releases/latest) (`d3d9on12-compat-x86.zip`), extract it, and either use `install.ps1` or copy `bin/x86/d3d9.dll` manually. The release also contains the before/after screenshots used above.
+
 Manual:
 
 1. Close the game.
@@ -68,7 +70,7 @@ Manual:
 3. Copy `C:\Windows\SysWOW64\d3d9.dll` into the same directory and name it `d3d9_real.dll`.
 4. Start the game.
 
-PowerShell:
+PowerShell (from an extracted release or a local build):
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1 -GameDir "C:\Path\To\Game"
@@ -105,10 +107,10 @@ Output: `bin/x86/d3d9.dll`.
 ```
 src/d3d9_compat.cpp      proxy + SetAppCompatData call (MIT)
 src/d3d9_compat.def      exports
-bin/x86/d3d9.dll         prebuilt 32-bit shim (SHA-256 below)
+bin/x86/d3d9.dll         build output; prebuilt copy is in Releases
 build.bat                MSVC x86 build
 install.ps1/uninstall.ps1
-docs/                    before/after screenshots
+docs/                    source images; published in Releases
 LICENSE                  MIT
 ```
 
