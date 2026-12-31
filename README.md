@@ -4,7 +4,11 @@ A tiny per-process **32-bit Direct3D 9 compatibility shim** for legacy Windows g
 
 It enables D3D9On12's existing application-compatibility flag **`AnythingTimes0Equals0`** for vertex and pixel shaders by calling the exported `SetAppCompatData` entry point of the already-loaded `d3d9on12.dll`. No system files, drivers, registry keys, or game executables are modified.
 
-**Upstream tracking:** [microsoft/D3D9On12#123](https://github.com/microsoft/D3D9On12/issues/123) — request for an official per-game app-compat entry for GuJian 2.
+**Upstream tracking:**
+
+- [microsoft/D3D9On12#123](https://github.com/microsoft/D3D9On12/issues/123) — request for an official per-game app-compat entry for GuJian 2 (open / Backlog).
+- [Linaro/works-on-woa#440](https://github.com/Linaro/works-on-woa/pull/440) — Windows on Arm compatibility catalog entry for GuJian 2 (open).
+- [elishacloud/dxwrapper#637](https://github.com/elishacloud/dxwrapper/issues/637) — feature request for an optional D3D9On12 app-compat flag (open).
 
 ## Background
 
@@ -68,7 +72,9 @@ Prebuilt binary SHA-256: `DCAD224F6F5C5D3E13C1809D72B595AE574ABFF2EBE8CF33B445D6
 
 ## References
 
-- Upstream issue: <https://github.com/microsoft/D3D9On12/issues/123>
+- Upstream issue for an official app-compat entry: <https://github.com/microsoft/D3D9On12/issues/123>
+- Windows on Arm compatibility catalog PR: <https://github.com/Linaro/works-on-woa/pull/440>
+- DxWrapper feature request: <https://github.com/elishacloud/dxwrapper/issues/637>
 - Microsoft D3D9On12: <https://github.com/microsoft/D3D9On12>
 - Related D3D9On12 per-game app-compat discussion: <https://github.com/microsoft/D3D9On12/issues/98>
 - DXVK GuJian 2 float fix: <https://github.com/doitsujin/dxvk/pull/3839>

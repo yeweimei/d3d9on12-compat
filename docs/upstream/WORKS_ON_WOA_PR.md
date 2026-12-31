@@ -1,12 +1,14 @@
 # PR for Linaro/works-on-woa
 
-The branch is already pushed to the fork:
+Submitted: https://github.com/Linaro/works-on-woa/pull/440
 
-- Compare / open PR: https://github.com/Linaro/works-on-woa/compare/staging...yeweimei:add-gujian2?expand=1
-- Fork branch: `yeweimei/works-on-woa:add-gujian2` (commit `0b8317de67d1908a0dc1fefb8a2d7f34861926eb`)
-- Changed file: `src/data/content/projects.json` (one new entry, 20 lines added)
+- Status: open, mergeable clean (no comments or reviews at the last check).
+- Branch: `yeweimei/works-on-woa:add-gujian2` (fork of Linaro/works-on-woa).
+- Latest head commit: `80c68b24d9e528566bbadc2c4e1edc2c35f318e5`.
+- Base: `Linaro/works-on-woa:staging` at `0e110f436fa9a4d4d431ea6563f7c7da943cd843`.
+- Changed file: `src/data/content/projects.json` (one new entry, 20 lines added, 0 deleted).
 
-The GitHub token available inside DSH could create the branch but not open a PR against the third-party repository (HTTP 403), so the final "Create pull request" click needs to be done in the browser.
+Note: the first push of the branch was converted to CRLF by the local working tree and initially showed the whole file as changed. The branch was force-updated with LF-only content, so the PR now contains only the 20-line GuJian 2 entry.
 
 ## PR title
 

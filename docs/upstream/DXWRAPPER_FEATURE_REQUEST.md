@@ -1,6 +1,9 @@
 # Feature request for elishacloud/dxwrapper
 
-Submit page: https://github.com/elishacloud/dxwrapper/issues/new
+Submitted: https://github.com/elishacloud/dxwrapper/issues/637
+
+- Status: open (no comments or reviews at the last check).
+- Request: make the D3D9On12 `AnythingTimes0Equals0` app-compat flag an optional, disabled-by-default DxWrapper setting and call it after D3D9On12 device creation. The issue offers to prepare and test a DxWrapper PR if the maintainer is interested.
 
 ## Title
 
